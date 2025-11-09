@@ -25,7 +25,7 @@ pip install -r requirements.txt
 4. Создание файла базы данных glossary.db в корне проекта
 
 ```
-touch glossary.db           # macOS / Linux
+touch glossary.db           # Linux / macOS
 type nul > glossary.db      # Windows
 ```
 
